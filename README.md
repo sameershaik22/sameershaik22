@@ -28,6 +28,7 @@ I value clear engineering, useful products, and continuous learning.
 | Project | What it does |
 |---|---|
 | [Jarvis AI](https://github.com/sameershaik22/jarvis) | Cloud-based AI research and lead-generation assistant for business workflows. |
+| [CodeDuelz](https://codeduelz.com) | AI-assisted coding evaluation and real-time timed coding battles for developers. |
 | [AI Sales Department](https://github.com/sameershaik22/Ai-Sales-Team) | Multi-agent sales operations concept covering lead generation, outreach, calling, and CRM workflows. |
 | [NyayaSetu](https://github.com/sameershaik22/NyayaSetu) | AI-assisted legal workflow prototype focused on document understanding and human-verified action tracking. |
 | [DesiSwad Foods](https://github.com/sameershaik22/Desiswaad-website) | E-commerce application for a food brand, with product, cart, checkout, and order-management workflows. |
