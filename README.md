@@ -1,64 +1,75 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Sameer Shaik</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>I'm a Computer Science undergraduate specializing in AI & Machine Learning, passionate about building practical software solutions and intelligent systems.
-
-I work across **Software Engineering, Full-Stack Development, AI/ML, and Generative AI**, with hands-on experience building scalable applications, AI-powered platforms, automation workflows, and backend systems.
-I've worked with technologies like Python, FastAPI, Next.js, React, PostgreSQL, Docker, and modern AI frameworks.
-I enjoy taking ideas from concept to implementation, solving real-world problems, and building products that create meaningful impact.
-**Currently exploring:** Agentic AI, LLMs, RAG systems, AI automation, and scalable software architecture.
-
-Always learning. Always building.
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sameershaik22"><img src="https://www.gitskins.com/api/section/stats?username=sameershaik22&theme=github-dark&mode=dark" alt="sameershaik22's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=sameershaik22&theme=nightowl&hide_border=true&cache_seconds=86400" alt="sameershaik22's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=sameershaik22&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sameershaik22&theme=github-dark&mode=dark" alt="Sameer Shaik's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=sameershaik22&theme=github-dark&mode=dark" alt="sameershaik22's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=sameershaik22&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sameershaik22&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=sameershaik22&theme=github-dark&mode=dark" />
-</picture>
-
 <div align="center">
-  <!---->
+
+# Hi, I'm Sameer Shaik 👋
+
+**Software Engineer · AI/ML & GenAI Developer · Full-Stack Engineer**
+
+Building practical software products, intelligent systems, and backend platforms.
+
+[Portfolio](https://www.desiswadfoods.com/) · [CodeDuelz](https://codeduelz.com) · [GitHub](https://github.com/sameershaik22)
+
 </div>
 
-<p align="center"><sub>Sameer Shaik · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sameershaik22">GitSkins</a></sub></p>
+---
+
+## About
+
+I'm a Computer Science undergraduate at **IIIT Nagpur**, specializing in **Artificial Intelligence and Machine Learning**. I enjoy turning ideas into working products—from backend APIs and full-stack applications to AI-powered tools and automation systems.
+
+My current areas of focus include:
+- Backend engineering, API design, and database-driven applications
+- Generative AI, LLM applications, RAG, and agentic workflows
+- Full-stack product development and practical system design
+
+I value clear engineering, useful products, and continuous learning.
+
+## Selected Projects
+
+| Project | What it does |
+|---|---|
+| [Jarvis AI](https://github.com/sameershaik22/jarvis) | Cloud-based AI research and lead-generation assistant for business workflows. |
+| [AI Sales Department](https://github.com/sameershaik22/Ai-Sales-Team) | Multi-agent sales operations concept covering lead generation, outreach, calling, and CRM workflows. |
+| [NyayaSetu](https://github.com/sameershaik22/NyayaSetu) | AI-assisted legal workflow prototype focused on document understanding and human-verified action tracking. |
+| [DesiSwad Foods](https://github.com/sameershaik22/Desiswaad-website) | E-commerce application for a food brand, with product, cart, checkout, and order-management workflows. |
+| [AgroSense AI](https://github.com/sameershaik22/AgroSense-AI) | Multimodal agriculture prototype for crop insights and farm decision support. |
+| [BuildMyAI Backend](https://github.com/sameershaik22/BuildMyAi_Backend) | Backend services for an AI-focused application. |
+
+## Technical Skills
+
+**Languages**  
+Python · TypeScript · JavaScript · Java · C++
+
+**Frontend**  
+React · Next.js · HTML · CSS · Tailwind CSS
+
+**Backend & APIs**  
+FastAPI · Node.js · Express · REST APIs · SQLAlchemy
+
+**Databases & Infrastructure**  
+PostgreSQL · MySQL · MongoDB · Redis · SQLite · Docker · Git
+
+**AI & Applied ML**  
+LLM applications · RAG · AI agents · Prompt Engineering · Machine Learning
+
+## Currently Exploring
+
+- Reliable agentic systems and multi-agent orchestration
+- Retrieval-augmented generation and LLM application architecture
+- Scalable backend services and production-ready full-stack systems
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sameershaik22&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sameershaik22&layout=compact&hide_border=true" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=sameershaik22&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+<div align="center">
+  <sub>Always learning. Always building.</sub>
+</div>
