@@ -1,105 +1,67 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Sameer Shaik</h1>
 
-# Hi, I'm Sameer Shaik 👋
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-**Software Engineer · AI/ML & GenAI Developer · Full-Stack Engineer**
+## 📌 About Me
+- 💡 <em>I'm a Computer Science undergraduate specializing in AI & Machine Learning, passionate about building practical software solutions and intelligent systems.
 
-I build practical software products, AI-powered workflows, and backend systems.
+I work across **Software Engineering, Full-Stack Development, AI/ML, and Generative AI**, with hands-on experience building scalable applications, AI-powered platforms, automation workflows, and backend systems.
 
-[Portfolio](https://www.desiswadfoods.com/) · [CodeDuelz](https://codeduelz.com) · [GitHub](https://github.com/sameershaik22)
+I've worked with technologies like Python, FastAPI, Next.js, React, PostgreSQL, Docker, and modern AI frameworks.
 
-</div>
+I enjoy taking ideas from concept to implementation, solving real-world problems, and building products that create meaningful impact.
 
----
+**Currently exploring:** Agentic AI, LLMs, RAG systems, AI automation, and scalable software architecture.
 
-## About
+Always learning. Always building.
 
-I'm a Computer Science undergraduate at **IIIT Nagpur**, specializing in **Artificial Intelligence and Machine Learning**. I enjoy taking ideas from problem definition to working software—building APIs, full-stack applications, data-driven tools, and AI-assisted systems.
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sameershaik22"><img src="https://www.gitskins.com/api/section/stats?username=sameershaik22&theme=github-dark&mode=dark" alt="sameershaik22's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=sameershaik22&theme=nightowl&hide_border=true&cache_seconds=86400" alt="sameershaik22's GitHub Streak" width="49%" />
+</p>
 
-**Areas of focus**
-- Backend engineering, API design, and database-driven applications
-- Generative AI, LLM applications, retrieval-augmented generation, and agentic workflows
-- Full-stack product development, automation, and practical system design
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=sameershaik22&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=sameershaik22&theme=github-dark&mode=dark" alt="Sameer Shaik's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=sameershaik22&theme=github-dark&mode=dark" alt="sameershaik22's Activity Graph" />
+</p>
 
-I value clear engineering, useful products, and continuous learning.
+## 🛠️ Languages & Tools
 
-## Featured Projects
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-| Project | Overview |
-|---|---|
-| [Jarvis AI](https://github.com/sameershaik22/jarvis) | Cloud-oriented research and lead-generation workspace with configurable discovery, qualification, evidence capture, and export workflows. |
-| [AI Sales Department](https://github.com/sameershaik22/Ai-Sales-Team) | Multi-agent sales operations platform concept with a central AI Sales Director, specialist departments, governance controls, and CRM workflows. |
-| [NyayaSetu](https://github.com/sameershaik22/NyayaSetu) | Human-in-the-loop legal document workflow prototype that converts court judgments into reviewable and trackable action plans. |
-| [DesiSwad Foods](https://github.com/sameershaik22/Desiswaad-website) | Full-stack food e-commerce application with product discovery, cart, checkout, payments, order tracking, and admin workflows. |
-| [Autograder+](https://github.com/sameershaik22/code-Evalution) | Research implementation for AI-generated programming feedback, code execution, semantic analysis, and instructor-facing visualizations. |
-| [Conversation Evaluation System](https://github.com/sameershaik22/conversation-evaluator) | Retrieval-assisted conversation analysis using semantic search, a structured facet taxonomy, and LLM-based scoring. |
-| [Ahoum Events Platform](https://github.com/sameershaik22/AHOUM-CONNECT-PLATFORM) | Django REST backend for event discovery and enrollment, with OTP verification, JWT authentication, and role-based access. |
-| [Echoes of Chaos](https://github.com/sameershaik22/echoes-of-chaos) | Real-time multiplayer social-deduction and codebreaking browser game. |
-| [BuildMyAI](https://github.com/sameershaik22/Frontend_BuildMyAi) | AI product frontend, paired with a separate [FastAPI backend](https://github.com/sameershaik22/BuildMyAi_Backend). |
-| [WebStudio](https://github.com/sameershaik22/WebStudio) | Digital studio website with a React frontend and FastAPI enquiry backend. |
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-## More Projects
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-### AI, machine learning & data
-- [Medical AI Assistant](https://github.com/sameershaik22/medical-ai-assistant) — informational health assistant prototype with report OCR, account workflows, and optional voice interaction.
-- [Speech Emotion Recognition](https://github.com/sameershaik22/codealpha_tasks) — notebook-based audio classification experiment using the RAVDESS dataset.
-- [Accident Risk Index Prediction](https://github.com/sameershaik22/Accident-Risk-Index-Prediction-Using-ML) — road-accident data cleaning and machine-learning exploration.
-- [Credit Card Fraud Detection](https://github.com/sameershaik22/Credit_Card_Fraud_Detection_Using-ML) — transaction data exploration and class-imbalance analysis.
-- [Data Handling & Visualization](https://github.com/sameershaik22/data-handling-visualization-) — Python notebooks for data preparation, cleaning, and visualization.
-- [6G Network Allocation Optimization](https://github.com/sameershaik22/6G-network-allocation-optimization-) — repository for a network-allocation optimization project.
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-### Full-stack applications & web engineering
-- [Visitor Management System](https://github.com/sameershaik22/visitor-managment) — Laravel application for visitor, department, and user administration.
-- [Nexus Workforce Dashboard](https://github.com/sameershaik22/Nexus-Project-Management-Dashboard) — React and TypeScript project/workforce dashboard with tasks, employee views, and analytics.
-- [Real-time Chat Application](https://github.com/sameershaik22/react-node-test-assessment) — React and Express chat application with live messaging and search.
-- [Social Media Comment API](https://github.com/sameershaik22/social-media-comment-api) — backend architecture and API design for social account, comment, and reply workflows.
-- [LiveTrack Pro](https://github.com/sameershaik22/location-tracker) — consent-based live location-sharing and tracking prototype.
-- [BUZ Construction Website](https://github.com/sameershaik22/BuzConstructions) — company website platform with Next.js frontend and FastAPI backend.
-- [Success-JS](https://github.com/sameershaik22/SUCCESS-JS) — responsive website for e-commerce and Shopify development services.
-- [TailorTech](https://github.com/sameershaik22/tailortech) — modular mobile-device components concept and web prototype.
-- [Digital Portfolio](https://github.com/sameershaik22/digital-portfolio) — React-based creative portfolio landing-page prototype.
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-### Automation, integrations & product analysis
-- [AutoBid Bot](https://github.com/sameershaik22/Ai-Auto-Job-bid-bot) — AI-assisted job application workflow prototype with resume parsing and browser automation.
-- [Binance Futures Testnet Bot](https://github.com/sameershaik22/binance-trading-bot-testnet) — Python CLI project for placing and logging simulated testnet orders; not intended for live trading.
-- [VocalLabs Product Teardown](https://github.com/sameershaik22/vocallabs-product-teardown) — product and go-to-market analysis assignment.
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-## Technical Skills
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-**Languages**  
-Python · TypeScript · JavaScript · Java · C++
-
-**Frontend**  
-React · Next.js · HTML · CSS · Tailwind CSS
-
-**Backend & APIs**  
-FastAPI · Node.js · Express · Django · Laravel · REST APIs · SQLAlchemy
-
-**Databases & Infrastructure**  
-PostgreSQL · MySQL · MongoDB · Redis · SQLite · Docker · Git
-
-**AI & Applied ML**  
-LLM applications · RAG · AI agents · Prompt Engineering · Machine Learning · NLP
-
-## Currently Exploring
-
-- Reliable agentic systems and multi-agent orchestration
-- Retrieval-augmented generation and LLM application architecture
-- Scalable backend services and production-oriented full-stack systems
-
-## GitHub Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=sameershaik22&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sameershaik22&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=sameershaik22&theme=github-dark&mode=dark" />
+</picture>
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sameershaik22&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sameershaik22&layout=compact&hide_border=true" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=sameershaik22&hide_border=true" alt="GitHub contribution streak" />
-
+  <!---->
 </div>
 
----
-
-<div align="center">
-  <sub>Always learning. Always building.</sub>
-</div>
+<p align="center"><sub>Sameer Shaik · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sameershaik22">GitSkins</a></sub></p>
