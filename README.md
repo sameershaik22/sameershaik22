@@ -3,7 +3,14 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>I'm a Computer Science undergraduate specializing in AI & Machine Learning, passionate about building practical software solutions and intelligent systems.
+
+I work across **Software Engineering, Full-Stack Development, AI/ML, and Generative AI**, with hands-on experience building scalable applications, AI-powered platforms, automation workflows, and backend systems.
+I've worked with technologies like Python, FastAPI, Next.js, React, PostgreSQL, Docker, and modern AI frameworks.
+I enjoy taking ideas from concept to implementation, solving real-world problems, and building products that create meaningful impact.
+**Currently exploring:** Agentic AI, LLMs, RAG systems, AI automation, and scalable software architecture.
+
+Always learning. Always building.
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
