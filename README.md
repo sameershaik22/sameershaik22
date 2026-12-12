@@ -3,18 +3,29 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>I'm a Computer Science undergraduate specializing in AI & Machine Learning, passionate about building practical software solutions and intelligent systems.
+- 💡 <em>Software Engineer | AI/ML & Generative AI Developer | Full-Stack Engineer
 
-I work across **Software Engineering, Full-Stack Development, AI/ML, and Generative AI**, with hands-on experience building scalable applications, AI-powered platforms, automation workflows, and backend systems.
+I'm a final-year B.Tech Computer Science student specializing in AI & ML at IIIT Nagpur (2027), passionate about building practical software products and intelligent AI-powered systems.
 
-I've worked with technologies like Python, FastAPI, Next.js, React, PostgreSQL, Docker, and modern AI frameworks.
+I work across software engineering, generative AI, agentic workflows, automation, backend development, and full-stack applications. I enjoy turning ideas into working products — from designing creative AI workflows and multi-agent architectures to developing APIs, intelligent automation systems, and scalable web applications.
 
-I enjoy taking ideas from concept to implementation, solving real-world problems, and building products that create meaningful impact.
+**Areas of Focus**
+- Generative AI, LLMs, RAG & AI Agents
+- Creative AI workflows and multi-agent systems
+- Python, FastAPI, REST APIs & backend engineering
+- React, Next.js, TypeScript & full-stack development
+- PostgreSQL, system design & database engineering
+- Workflow automation, integrations & intelligent tools
 
-**Currently exploring:** Agentic AI, LLMs, RAG systems, AI automation, and scalable software architecture.
+**What I Build**
+- AI-powered products and autonomous agent workflows
+- Intelligent research, lead generation and sales automation systems
+- Full-stack platforms and business applications
+- Machine learning solutions and practical prototypes
 
-Always learning. Always building.
+I believe in learning by building, solving real-world problems, and continuously improving through experimentation and engineering.
 
+Always exploring new technologies and building something meaningful.
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sameershaik22"><img src="https://www.gitskins.com/api/section/stats?username=sameershaik22&theme=github-dark&mode=dark" alt="sameershaik22's GitHub Stats" width="49%" /></a>
