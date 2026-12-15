@@ -24,6 +24,7 @@ My current focus is on building reliable applications with clear architecture, u
 | [Creative AI Flow](https://github.com/sameershaik22/Creative-Ai-Flow) | Multi-agent workflow for brand research, campaign strategy, content planning, and human review. |
 | [NyayaSetu](https://github.com/sameershaik22/NyayaSetu) | Legal-document processing prototype that turns court judgments into human-reviewed action plans. |
 | [BuildMyAI Backend](https://github.com/sameershaik22/BuildMyAi_Backend) | FastAPI backend for a booking-oriented application. |
+| [BuildMyAI Frontend](https://github.com/sameershaik22/Frontend_BuildMyAi) | Next.js and TypeScript frontend, with automated build checks in GitHub Actions. |
 
 ## How I approach engineering
 
