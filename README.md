@@ -26,6 +26,11 @@ My current focus is on building reliable applications with clear architecture, u
 | [BuildMyAI Backend](https://github.com/sameershaik22/BuildMyAi_Backend) | FastAPI backend for a booking-oriented application. |
 | [BuildMyAI Frontend](https://github.com/sameershaik22/Frontend_BuildMyAi) | Next.js and TypeScript frontend, with automated build checks in GitHub Actions. |
 
+## Open-source contributions
+
+- [website-generator #33](https://github.com/artart222/website-generator/pull/33) — Replaced a machine-dependent serial build time limit with a same-run scaling benchmark. **Merged.**
+- [acr-scanner #36](https://github.com/aithos-ecommerce/acr-scanner/pull/36) — Added JSON Schema validation for methodology grid files. **Merged.**
+
 ## How I approach engineering
 
 - Build end-to-end features and connect frontend, backend, and data layers.
