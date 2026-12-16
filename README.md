@@ -21,10 +21,11 @@ My current focus is on building reliable applications with clear architecture, u
 |---|---|
 | [AI Sales Department](https://github.com/sameershaik22/Ai-Sales-Team) | Multi-tenant AI sales platform with specialist agent workflows, approval controls, and a shared CRM. |
 | [Jarvis AI](https://github.com/sameershaik22/jarvis) | AI-assisted research workspace for discovering, qualifying, and organizing business leads. |
+| [Client Machine](https://github.com/sameershaik22/Client-agents-) | Six-agent lead research, website auditing, personalized outreach drafting, and follow-up workflow for small agencies. |
 | [Creative AI Flow](https://github.com/sameershaik22/Creative-Ai-Flow) | Multi-agent workflow for brand research, campaign strategy, content planning, and human review. |
 | [NyayaSetu](https://github.com/sameershaik22/NyayaSetu) | Legal-document processing prototype that turns court judgments into human-reviewed action plans. |
-| [BuildMyAI Backend](https://github.com/sameershaik22/BuildMyAi_Backend) | FastAPI backend for a booking-oriented application. |
-| [BuildMyAI Frontend](https://github.com/sameershaik22/Frontend_BuildMyAi) | Next.js and TypeScript frontend, with automated build checks in GitHub Actions. |
+| [DesiSwad Foods](https://github.com/sameershaik22/Desiswaad-website) | Full-stack e-commerce application with a Next.js storefront and FastAPI backend. |
+| [BuildMyAI](https://github.com/sameershaik22/BuildMyAi_Backend) | Booking application with a FastAPI backend and a separate [Next.js frontend](https://github.com/sameershaik22/Frontend_BuildMyAi). |
 
 ## Open-source contributions
 
