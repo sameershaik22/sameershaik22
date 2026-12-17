@@ -31,6 +31,7 @@ My current focus is on building reliable applications with clear architecture, u
 
 - [website-generator #33](https://github.com/artart222/website-generator/pull/33) — Replaced a machine-dependent serial build time limit with a same-run scaling benchmark. **Merged.**
 - [acr-scanner #36](https://github.com/aithos-ecommerce/acr-scanner/pull/36) — Added JSON Schema validation for methodology grid files. **Merged.**
+- [fastapi-nextjs-agent-starter #41](https://github.com/monchorox/fastapi-nextjs-agent-starter/pull/41) — Added and refined the README architecture and SSE sequence documentation, addressing review feedback. **Merged.**
 
 ## How I approach engineering
 
