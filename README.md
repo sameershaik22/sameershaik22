@@ -32,7 +32,7 @@ I care about engineering fundamentals: reliable APIs, secure data handling, usef
 
 - [DisputeBrain #1](https://github.com/sameershaik22/DisputeBrain/pull/1) — Merged cross-platform CI for backend tests and frontend type-check/build; fixed a Windows-only test interpreter path.
 - [DisputeBrain #2](https://github.com/sameershaik22/DisputeBrain/pull/2) — Merged weekly CodeQL analysis and Dependabot updates for backend, frontend, and GitHub Actions.
-- [NyayaSetu #2](https://github.com/sameershaik22/NyayaSetu/pull/2) — CodeQL and Dependabot automation submitted for review.
+- [NyayaSetu #2](https://github.com/sameershaik22/NyayaSetu/pull/2) — Merged weekly CodeQL analysis and Dependabot updates for backend, frontend, and GitHub Actions.
 
 ## Open-source contributions
 
