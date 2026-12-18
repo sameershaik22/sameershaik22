@@ -28,6 +28,12 @@ I care about engineering fundamentals: reliable APIs, secure data handling, usef
 | [Advanced Hybrid RAG](https://github.com/sameershaik22/advanced-hybrid-rag) | Hybrid retrieval project exploring document ingestion, retrieval, reranking, citations, and evaluation. |
 | [DesiSwad Foods](https://github.com/sameershaik22/Desiswaad-website) | Full-stack e-commerce application with a Next.js storefront and FastAPI backend. |
 
+## Repository quality work
+
+- [DisputeBrain #1](https://github.com/sameershaik22/DisputeBrain/pull/1) — Merged cross-platform CI for backend tests and frontend type-check/build; fixed a Windows-only test interpreter path.
+- [DisputeBrain #2](https://github.com/sameershaik22/DisputeBrain/pull/2) — CodeQL and Dependabot automation submitted for review.
+- [NyayaSetu #2](https://github.com/sameershaik22/NyayaSetu/pull/2) — CodeQL and Dependabot automation submitted for review.
+
 ## Open-source contributions
 
 ### Merged
