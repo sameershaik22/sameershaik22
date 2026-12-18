@@ -2,58 +2,65 @@
 
 **Software Engineering · Applied AI/ML · Backend & Full-Stack Development**
 
-I'm a Computer Science undergraduate at **IIIT Nagpur (AI & ML, 2027)**. I build practical software products that combine backend engineering, modern web applications, and AI-powered workflows.
+I'm a Computer Science undergraduate at **IIIT Nagpur (AI & ML, 2027)**. I build practical software across Python backends, web applications, retrieval systems, and AI-assisted workflows.
 
-My current focus is reliable application design: clear APIs, secure data handling, testable workflows, and AI features that remain reviewable by people.
+I care about engineering fundamentals: reliable APIs, secure data handling, useful tests, clear documentation, and AI systems whose outputs can be inspected and reviewed.
 
-## Technical areas
+## What I work with
 
-- **Languages:** Python, TypeScript, JavaScript, SQL
-- **Backend:** FastAPI, REST APIs, SQLAlchemy, Node.js
-- **Frontend:** React, Next.js, Tailwind CSS
-- **Data:** PostgreSQL, SQLite, data modelling
-- **AI/ML:** LLM integrations, retrieval-augmented generation, agent workflows, applied machine learning
-- **Engineering:** Git, API integration, automated testing, documentation, Docker
+| Area | Technologies |
+|---|---|
+| Languages | Python, TypeScript, JavaScript, SQL |
+| Backend | FastAPI, REST APIs, SQLAlchemy, Node.js |
+| Frontend | React, Next.js, Tailwind CSS |
+| Data | PostgreSQL, SQLite, vector search |
+| AI engineering | LLM integrations, RAG, agent workflows, evaluation |
+| Engineering tools | Git, Docker, pytest, Playwright, GitHub Actions |
 
 ## Selected projects
 
-| Project | What it does |
+| Project | Focus |
 |---|---|
-| [AI Sales Department](https://github.com/sameershaik22/Ai-Sales-Team) | Multi-tenant AI sales platform with specialist agent workflows, approval controls, and a shared CRM. |
-| [Jarvis AI](https://github.com/sameershaik22/jarvis) | AI-assisted research workspace for discovering, qualifying, and organizing business leads. |
-| [Client Machine](https://github.com/sameershaik22/Client-agents-) | Six-agent lead research, website auditing, personalized outreach drafting, and follow-up workflow for small agencies. |
-| [Creative AI Flow](https://github.com/sameershaik22/Creative-Ai-Flow) | Multi-agent workflow for brand research, campaign strategy, content planning, and human review. |
+| [AI Sales Department](https://github.com/sameershaik22/Ai-Sales-Team) | Multi-tenant AI sales platform with specialist agent workflows, approval controls, and a shared CRM. Phase 1 and the Phase 2 vertical slice are documented; later provider integrations remain in progress. |
+| [Jarvis AI](https://github.com/sameershaik22/jarvis) | AI-assisted research workspace for discovering and qualifying business leads with supporting evidence and exportable reports. |
+| [DisputeBrain](https://github.com/sameershaik22/DisputeBrain) | Hindsight-backed dispute investigation prototype with evidence review, memory workflows, and human approval controls. |
 | [NyayaSetu](https://github.com/sameershaik22/NyayaSetu) | Legal-document processing prototype that turns court judgments into human-reviewed action plans. |
+| [Advanced Hybrid RAG](https://github.com/sameershaik22/advanced-hybrid-rag) | Hybrid retrieval project exploring document ingestion, retrieval, reranking, citations, and evaluation. |
 | [DesiSwad Foods](https://github.com/sameershaik22/Desiswaad-website) | Full-stack e-commerce application with a Next.js storefront and FastAPI backend. |
-| [BuildMyAI](https://github.com/sameershaik22/BuildMyAi_Backend) | Booking application with a FastAPI backend and a separate [Next.js frontend](https://github.com/sameershaik22/Frontend_BuildMyAI). |
 
 ## Open-source contributions
 
 ### Merged
 
-- [website-generator #33](https://github.com/artart222/website-generator/pull/33) — Replaced a machine-dependent serial build time limit with a same-run scaling benchmark.
+- [fastapi-nextjs-agent-starter #41](https://github.com/monchorox/fastapi-nextjs-agent-starter/pull/41) — Added and refined architecture and SSE sequence documentation after review.
+- [website-generator #33](https://github.com/artart222/website-generator/pull/33) — Improved benchmark reliability with a same-run scaling comparison.
 - [acr-scanner #36](https://github.com/aithos-ecommerce/acr-scanner/pull/36) — Added JSON Schema validation for methodology grid files.
-- [fastapi-nextjs-agent-starter #41](https://github.com/monchorox/fastapi-nextjs-agent-starter/pull/41) — Added and refined README architecture and SSE sequence documentation in response to review feedback.
+- [jarvis #7](https://github.com/sameershaik22/jarvis/pull/7) — Added a local development setup guide.
+- [jarvis #6](https://github.com/sameershaik22/jarvis/pull/6) — Added health endpoint contract coverage.
+- [AI Sales Department #7](https://github.com/sameershaik22/Ai-Sales-Team/pull/7) — Corrected project status documentation to distinguish completed work from roadmap items.
 
-### Submitted for review
+### Open for review
 
-- [fastapi-nextjs-agent-starter #42](https://github.com/monchorox/fastapi-nextjs-agent-starter/pull/42) — Ensure upstream async streams are closed when clients disconnect, with a cancellation regression test.
-- [acr-scanner #38](https://github.com/aithos-ecommerce/acr-scanner/pull/38) — Handle malformed, non-object UCP profile responses safely and prevent invalid compliance scoring.
-- [jarvis #8](https://github.com/sameershaik22/jarvis/pull/8) — Add lead-evidence verification and spreadsheet formula-injection edge-case tests.
+- [rag-eval-lab #9](https://github.com/cristianvelasco-fm/rag-eval-lab/pull/9) — Reject baseline comparisons when the index (chunking profile) differs.
+- [fastapi-nextjs-agent-starter #42](https://github.com/monchorox/fastapi-nextjs-agent-starter/pull/42) — Close upstream async streams when clients disconnect.
+- [acr-scanner #38](https://github.com/aithos-ecommerce/acr-scanner/pull/38) — Handle malformed non-object UCP profiles safely.
+- [jarvis #8](https://github.com/sameershaik22/jarvis/pull/8) — Add evidence-verification and spreadsheet-export edge-case tests.
+
+Some additional community-readiness changes remain draft while licensing and ownership checks are pending.
 
 ## Engineering approach
 
-- Build end-to-end features across frontend, backend, and data layers.
-- Keep AI outputs reviewable, traceable, and subject to human approval where appropriate.
-- Prefer maintainable APIs, explicit configuration, and testable workflows.
-- Improve projects through debugging, automated tests, documentation, and iterative review.
-- Contribute to open source with focused changes that solve reproducible problems.
+- Build and test features across backend, frontend, and data layers.
+- Prefer explicit interfaces, reproducible tests, and maintainable architecture.
+- Make AI-assisted decisions traceable and subject to human review where appropriate.
+- Contribute focused fixes, regression tests, and documentation to projects maintained by others.
+- Describe implementation status and test results accurately.
 
-## Currently improving
+## Current learning focus
 
-- Production-grade backend architecture and application security
+- Production-grade Python backend engineering
 - Reliable agentic systems and retrieval-augmented generation
-- Testing, observability, and deployment practices
+- Evaluation, observability, and application security
 - Collaborative open-source development
 
 ## Contact
