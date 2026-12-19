@@ -50,6 +50,7 @@ I care about engineering fundamentals: reliable APIs, secure data handling, usef
 ### Open for review
 
 - [Jarvis AI #8](https://github.com/sameershaik22/jarvis/pull/8) — Add evidence-verification and spreadsheet-export edge-case tests. CI is passing; maintainer review is pending.
+- [key-presser-automation #8](https://github.com/donkersloot/key-presser-automation/pull/8) — Reject unsupported mouse-button values instead of silently issuing a right-click; adds regression tests and documents the accepted values. Maintainer review is pending.
 
 Some additional community-readiness changes remain draft while licensing and ownership checks are pending.
 
