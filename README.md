@@ -41,16 +41,15 @@ I care about engineering fundamentals: reliable APIs, secure data handling, usef
 - [fastapi-nextjs-agent-starter #41](https://github.com/monchorox/fastapi-nextjs-agent-starter/pull/41) — Added and refined architecture and SSE sequence documentation after review.
 - [website-generator #33](https://github.com/artart222/website-generator/pull/33) — Improved benchmark reliability with a same-run scaling comparison.
 - [acr-scanner #36](https://github.com/aithos-ecommerce/acr-scanner/pull/36) — Added JSON Schema validation for methodology grid files.
+- [rag-eval-lab #9](https://github.com/cristianvelasco-fm/rag-eval-lab/pull/9) — Prevented invalid baseline comparisons across different retrieval index configurations.
+- [fastapi-nextjs-agent-starter #42](https://github.com/monchorox/fastapi-nextjs-agent-starter/pull/42) — Ensured upstream async streams are closed when clients disconnect.
 - [jarvis #7](https://github.com/sameershaik22/jarvis/pull/7) — Added a local development setup guide.
 - [jarvis #6](https://github.com/sameershaik22/jarvis/pull/6) — Added health endpoint contract coverage.
 - [AI Sales Department #7](https://github.com/sameershaik22/Ai-Sales-Team/pull/7) — Corrected project status documentation to distinguish completed work from roadmap items.
 
 ### Open for review
 
-- [rag-eval-lab #9](https://github.com/cristianvelasco-fm/rag-eval-lab/pull/9) — Reject baseline comparisons when the index (chunking profile) differs.
-- [fastapi-nextjs-agent-starter #42](https://github.com/monchorox/fastapi-nextjs-agent-starter/pull/42) — Close upstream async streams when clients disconnect.
-- [acr-scanner #38](https://github.com/aithos-ecommerce/acr-scanner/pull/38) — Handle malformed non-object UCP profiles safely.
-- [jarvis #8](https://github.com/sameershaik22/jarvis/pull/8) — Add evidence-verification and spreadsheet-export edge-case tests.
+- [Jarvis AI #8](https://github.com/sameershaik22/jarvis/pull/8) — Add evidence-verification and spreadsheet-export edge-case tests. CI is passing; maintainer review is pending.
 
 Some additional community-readiness changes remain draft while licensing and ownership checks are pending.
 
