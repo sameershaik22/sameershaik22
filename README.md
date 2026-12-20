@@ -44,8 +44,10 @@ I care about engineering fundamentals: reliable APIs, secure data handling, usef
 - [website-generator #33](https://github.com/artart222/website-generator/pull/33) — Improved benchmark reliability with a same-run scaling comparison.
 - [acr-scanner #36](https://github.com/aithos-ecommerce/acr-scanner/pull/36) — Added JSON Schema validation for methodology grid files.
 - [rag-eval-lab #9](https://github.com/cristianvelasco-fm/rag-eval-lab/pull/9) — Prevented invalid baseline comparisons across different retrieval index configurations.
-- [jarvis #7](https://github.com/sameershaik22/jarvis/pull/7) — Added a local development setup guide.
-- [jarvis #6](https://github.com/sameershaik22/jarvis/pull/6) — Added health endpoint contract coverage.
+### Maintainer changes in my own repositories
+
+- [Jarvis AI #7](https://github.com/sameershaik22/jarvis/pull/7) — Added a local development setup guide.
+- [Jarvis AI #6](https://github.com/sameershaik22/jarvis/pull/6) — Added health endpoint contract coverage.
 - [AI Sales Department #7](https://github.com/sameershaik22/Ai-Sales-Team/pull/7) — Corrected project status documentation to distinguish completed work from roadmap items.
 
 ### Open for review
