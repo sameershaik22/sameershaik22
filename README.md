@@ -54,6 +54,10 @@ I care about engineering fundamentals: reliable APIs, secure data handling, usef
 
 Some additional community-readiness changes remain draft while licensing and ownership checks are pending.
 
+### Code reviews
+
+- [crewAI #11052](https://github.com/crewAIInc/crewAI/pull/11052#discussion_r4991594529) — Reported a remaining symlink-based path-containment edge case in artifact loading and requested a regression test. The review is pending; this is a review comment, not an authored or merged PR.
+
 ## Engineering approach
 
 - Build and test features across backend, frontend, and data layers.
