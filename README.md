@@ -39,10 +39,11 @@ I care about engineering fundamentals: reliable APIs, secure data handling, usef
 ### Merged
 
 - [fastapi-nextjs-agent-starter #41](https://github.com/monchorox/fastapi-nextjs-agent-starter/pull/41) — Added and refined architecture and SSE sequence documentation after review.
+- [fastapi-nextjs-agent-starter #42](https://github.com/monchorox/fastapi-nextjs-agent-starter/pull/42) — Ensured upstream async streams are closed when clients disconnect.
+- [key-presser-automation #8](https://github.com/donkersloot/key-presser-automation/pull/8) — Reject unsupported mouse-button values instead of silently issuing a right-click; added regression tests and documented accepted values.
 - [website-generator #33](https://github.com/artart222/website-generator/pull/33) — Improved benchmark reliability with a same-run scaling comparison.
 - [acr-scanner #36](https://github.com/aithos-ecommerce/acr-scanner/pull/36) — Added JSON Schema validation for methodology grid files.
 - [rag-eval-lab #9](https://github.com/cristianvelasco-fm/rag-eval-lab/pull/9) — Prevented invalid baseline comparisons across different retrieval index configurations.
-- [fastapi-nextjs-agent-starter #42](https://github.com/monchorox/fastapi-nextjs-agent-starter/pull/42) — Ensured upstream async streams are closed when clients disconnect.
 - [jarvis #7](https://github.com/sameershaik22/jarvis/pull/7) — Added a local development setup guide.
 - [jarvis #6](https://github.com/sameershaik22/jarvis/pull/6) — Added health endpoint contract coverage.
 - [AI Sales Department #7](https://github.com/sameershaik22/Ai-Sales-Team/pull/7) — Corrected project status documentation to distinguish completed work from roadmap items.
@@ -50,7 +51,6 @@ I care about engineering fundamentals: reliable APIs, secure data handling, usef
 ### Open for review
 
 - [Jarvis AI #8](https://github.com/sameershaik22/jarvis/pull/8) — Add evidence-verification and spreadsheet-export edge-case tests. CI is passing; maintainer review is pending.
-- [key-presser-automation #8](https://github.com/donkersloot/key-presser-automation/pull/8) — Reject unsupported mouse-button values instead of silently issuing a right-click; adds regression tests and documents the accepted values. Maintainer review is pending.
 
 Some additional community-readiness changes remain draft while licensing and ownership checks are pending.
 
