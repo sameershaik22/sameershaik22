@@ -53,6 +53,7 @@ I care about engineering fundamentals: reliable APIs, secure data handling, usef
 ### Open for review
 
 - [Jarvis AI #8](https://github.com/sameershaik22/jarvis/pull/8) — Add evidence-verification and spreadsheet-export edge-case tests. CI is passing; maintainer review is pending.
+- [tabheal #21](https://github.com/krinaspil/tabheal/pull/21) — Added an optional Streamlit upload example with clean/quarantined row views and source-line diagnostics. CI is awaiting maintainer approval; full runtime verification is pending.
 
 Some additional community-readiness changes remain draft while licensing and ownership checks are pending.
 
