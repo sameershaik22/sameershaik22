@@ -38,6 +38,7 @@ I care about engineering fundamentals: reliable APIs, secure data handling, usef
 
 ### Merged
 
+- [SELLABLE #248](https://github.com/HarshDubey23/SELLABLE/pull/248) — Added a raw-HTTP regression test for invalid MCP `Content-Length` headers; merged December 24, 2026.
 - [fastapi-nextjs-agent-starter #41](https://github.com/monchorox/fastapi-nextjs-agent-starter/pull/41) — Added and refined architecture and SSE sequence documentation after review.
 - [fastapi-nextjs-agent-starter #42](https://github.com/monchorox/fastapi-nextjs-agent-starter/pull/42) — Ensured upstream async streams are closed when clients disconnect.
 - [key-presser-automation #8](https://github.com/donkersloot/key-presser-automation/pull/8) — Reject unsupported mouse-button values instead of silently issuing a right-click; added regression tests and documented accepted values.
@@ -54,11 +55,13 @@ I care about engineering fundamentals: reliable APIs, secure data handling, usef
 
 - [Jarvis AI #8](https://github.com/sameershaik22/jarvis/pull/8) — Add evidence-verification and spreadsheet-export edge-case tests. CI is passing; maintainer review is pending.
 - [tabheal #21](https://github.com/krinaspil/tabheal/pull/21) — Added an optional Streamlit upload example with clean/quarantined row views and source-line diagnostics. CI is awaiting maintainer approval; full runtime verification is pending.
-- [SELLABLE #248](https://github.com/HarshDubey23/SELLABLE/pull/248) — Added a raw-HTTP regression test for non-numeric MCP `Content-Length` headers and aligned the 400 error response. CI has not reported a run yet; local tests were not run.
 
 Some additional community-readiness changes remain draft while licensing and ownership checks are pending.
 
 ### Code reviews
+
+- [SELLABLE #449](https://github.com/HarshDubey23/SELLABLE/pull/449#pullrequestreview-6530781442) — Recommended independent regression tests for Host and Origin validation.
+- [SELLABLE #444](https://github.com/HarshDubey23/SELLABLE/pull/444#pullrequestreview-6530879555) — Flagged credential redaction across URL validation error paths.
 
 - [crewAI #11052](https://github.com/crewAIInc/crewAI/pull/11052#discussion_r4991594529) — Reported a remaining symlink-based path-containment edge case in artifact loading and requested a regression test. The review is pending; this is a review comment, not an authored or merged PR.
 - [seeitfail #50](https://github.com/Marshal-GG/seeitfail/pull/50#pullrequestreview-6428110238) — Flagged a potential false positive where ordinary expected application text containing a duration could be mistaken for runner timing output. The PR was later merged; this records review feedback, not an authored code contribution.
@@ -77,6 +80,10 @@ Some additional community-readiness changes remain draft while licensing and own
 - Reliable agentic systems and retrieval-augmented generation
 - Evaluation, observability, and application security
 - Collaborative open-source development
+
+## Connect and collaborate
+
+I'm interested in collaborating with open-source maintainers, AI engineering communities and student developer groups on agent reliability, backend security and practical evaluation. If you are working on these problems, explore my projects above or open a discussion in the relevant repository.
 
 ## Contact
 
